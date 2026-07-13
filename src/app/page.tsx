@@ -239,7 +239,7 @@ export default function Home() {
             Know how often users search your site in LLMs and when it last trained on your data
           </h1>
           <p className="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-10 leading-relaxed">
-            Identify every LLM, crawler, and agent visiting your site. See when they last crawled, what data they indexed, and control training permissions.
+            Identify every LLM, crawler, and agent visiting your site. See when they last crawled and what data they indexed.
           </p>
           <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
             <button className="w-full sm:w-auto bg-primary text-on-primary px-8 py-4 rounded-md font-bold text-md hover:bg-neutral-800 transition-all shadow-md hover:shadow-lg cursor-pointer">
@@ -286,7 +286,7 @@ export default function Home() {
                 </button>
                 <span className="px-3 py-1.5 bg-neutral-100 text-on-surface font-label-md text-label-md font-semibold rounded-md border border-neutral-200/50 flex items-center gap-2">
                   <span className="w-2 h-2 rounded-full bg-primary animate-pulse"></span>{" "}
-                  142 Active Agents Identified
+                  142 Total Bot Visits
                 </span>
               </div>
             </div>
