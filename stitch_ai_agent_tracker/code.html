@@ -1,0 +1,381 @@
+<!DOCTYPE html><html class="light" lang="en" style=""><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Geist:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">try{
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "surface-container-highest": "#e2e2e2",
+                "on-error-container": "#93000a",
+                "on-secondary-container": "#63646c",
+                "primary-fixed": "#e2e2e2",
+                "primary": "#000000",
+                "surface": "#f9f9f9",
+                "surface-container-lowest": "#ffffff",
+                "on-primary-fixed-variant": "#474747",
+                "error-container": "#ffdad6",
+                "primary-container": "#1b1b1b",
+                "on-tertiary-fixed-variant": "#454749",
+                "surface-container": "#eeeeee",
+                "primary-fixed-dim": "#c6c6c6",
+                "tertiary": "#000000",
+                "on-surface-variant": "#4c4546",
+                "tertiary-container": "#1a1c1e",
+                "on-background": "#1a1c1c",
+                "inverse-surface": "#2f3131",
+                "secondary": "#5d5e66",
+                "surface-bright": "#f9f9f9",
+                "surface-tint": "#5e5e5e",
+                "inverse-on-surface": "#f0f1f1",
+                "on-primary": "#ffffff",
+                "inverse-primary": "#c6c6c6",
+                "secondary-container": "#e3e1ec",
+                "on-primary-container": "#848484",
+                "surface-container-high": "#e8e8e8",
+                "on-tertiary-container": "#838487",
+                "outline-variant": "#cfc4c5",
+                "on-primary-fixed": "#1b1b1b",
+                "secondary-fixed-dim": "#c6c5cf",
+                "secondary-fixed": "#e3e1ec",
+                "on-tertiary-fixed": "#1a1c1e",
+                "surface-container-low": "#f3f3f4",
+                "tertiary-fixed-dim": "#c6c6c9",
+                "surface-variant": "#e2e2e2",
+                "surface-dim": "#dadada",
+                "on-secondary-fixed": "#1a1b22",
+                "background": "#f9f9f9",
+                "on-tertiary": "#ffffff",
+                "on-error": "#ffffff",
+                "on-surface": "#1a1c1c",
+                "tertiary-fixed": "#e2e2e5",
+                "on-secondary-fixed-variant": "#46464e",
+                "on-secondary": "#ffffff",
+                "outline": "#7e7576",
+                "error": "#ba1a1a"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "container-max": "1280px",
+                "margin-desktop": "40px",
+                "margin-mobile": "16px",
+                "base": "8px",
+                "gutter": "24px"
+        },
+        "fontFamily": {
+                "body-md": [
+                        "Geist"
+                ],
+                "label-sm": [
+                        "Geist"
+                ],
+                "headline-lg": [
+                        "Geist"
+                ],
+                "display-lg": [
+                        "Geist"
+                ],
+                "headline-md": [
+                        "Geist"
+                ],
+                "label-md": [
+                        "Geist"
+                ],
+                "body-lg": [
+                        "Geist"
+                ]
+        },
+        "fontSize": {
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "24px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "label-sm": [
+                        "12px",
+                        {
+                                "lineHeight": "16px",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-lg": [
+                        "32px",
+                        {
+                                "lineHeight": "40px",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "display-lg": [
+                        "48px",
+                        {
+                                "lineHeight": "56px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "headline-md": [
+                        "24px",
+                        {
+                                "lineHeight": "32px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "label-md": [
+                        "14px",
+                        {
+                                "lineHeight": "20px",
+                                "letterSpacing": "0.01em",
+                                "fontWeight": "500"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "400"
+                        }
+                ]
+        }
+},
+    },
+  }
+}catch(_e){}</script></head><body class="bg-background text-on-surface font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="bg-surface/90 backdrop-blur-md sticky top-0 z-50 border-b border-outline-variant/30">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="text-headline-md font-headline-md font-bold text-primary">AgentGate</div>
+<div class="hidden md:flex space-x-8">
+<a class="text-primary font-bold border-b-2 border-primary font-label-md text-label-md" href="#">Features</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200 font-label-md text-label-md" href="#">Pricing</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200 font-label-md text-label-md" href="#">Docs</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-on-surface-variant font-medium hover:text-primary transition-colors font-label-md text-label-md">Login</button>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-bold hover:opacity-90 transition-opacity duration-150 font-label-md text-label-md">Get Started</button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative pt-20 pb-32 overflow-hidden px-margin-mobile md:px-margin-desktop border-b border-surface-container-high">
+<div class="max-w-container-max mx-auto text-center">
+
+<h1 class="font-display-lg text-display-lg mb-6 max-w-4xl mx-auto tracking-tight text-on-surface">Know how often users search your site in LLMs and when it last trained on your data</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-10">
+                Identify every LLM, crawler, and agent visiting your site. See when they last crawled and what they learned.
+            </p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-lg font-bold text-lg hover:shadow-xl transition-all">
+                    Monitor Your Traffic for Free
+                </button>
+<button class="glass-panel text-primary px-8 py-4 rounded-lg font-bold text-lg border border-primary hover:bg-surface-container-high transition-all">
+                    Request API Demo
+                </button>
+</div>
+</div>
+</section>
+<!---->
+<section class="py-24 px-margin-mobile md:px-margin-desktop">
+<div class="max-w-4xl mx-auto">
+<div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-outline-variant/40">
+<div class="bg-surface-container-low/50 px-6 py-4 border-b border-outline-variant/30 flex justify-between items-center">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">analytics</span>
+<span class="font-headline-md text-headline-md">Live Agent Stream</span>
+</div>
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-surface-container text-on-surface font-label-md text-label-md rounded-full flex items-center gap-2">
+<span class="status-dot bg-on-background"></span> 142 Active Agents Identified
+                        </span>
+</div>
+</div>
+<div class="divide-y divide-outline-variant/20 font-body-md text-body-md">
+<!-- Entry 1 -->
+<div class="p-6 hover:bg-surface-container-low transition-colors group flex items-start gap-4" style="opacity: 1; transform: translateY(0px); transition: 0.5s ease-out;" data-stitch-orig-opacity="1"><div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">smart_toy</span></div><div class="flex-1"><div class="flex justify-between mb-1"><span class="font-bold text-on-surface">GPTBot (OpenAI)</span><span class="text-on-surface-variant text-sm">2 minutes ago</span></div><div class="flex gap-6 text-on-surface-variant text-sm"><span class="flex items-center gap-1">Main training crawler. Scrapes web for future model training (e.g., GPT-5).</span></div></div><span class="px-2 py-0.5 bg-on-background text-on-primary rounded text-xs font-bold">Training</span></div>
+<!-- Entry 2 -->
+<div class="p-6 hover:bg-surface-container-low transition-colors group flex items-start gap-4" style="opacity: 1; transform: translateY(0px); transition: 0.5s ease-out;" data-stitch-orig-opacity="1"><div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-secondary"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">travel_explore</span></div><div class="flex-1"><div class="flex justify-between mb-1"><span class="font-bold text-on-surface">OAI-SearchBot</span><span class="text-on-surface-variant text-sm">15 minutes ago</span></div><div class="flex gap-6 text-on-surface-variant text-sm"><span class="flex items-center gap-1">Search indexer. Allows site to surface in real-time ChatGPT search results.</span></div></div><span class="px-2 py-0.5 border border-on-surface-variant text-on-surface-variant rounded text-xs font-bold">Indexer</span></div>
+<!-- Entry 3 -->
+<div class="p-6 hover:bg-surface-container-low transition-colors group flex items-start gap-4" style="opacity: 1; transform: translateY(0px); transition: 0.5s ease-out;" data-stitch-orig-opacity="1"><div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">search</span></div><div class="flex-1"><div class="flex justify-between mb-1"><span class="font-bold text-on-surface">Perplexity (User)</span><span class="text-primary font-bold animate-pulse text-sm">Real-time visit</span></div><div class="flex gap-6 text-on-surface-variant text-sm"><span class="flex items-center gap-1">Real-time live-fetch bot for specific/obscure queries.</span></div></div><span class="px-2 py-0.5 bg-surface-container text-on-surface rounded text-xs font-bold">Live-Fetch</span></div>
+<div class="p-6 hover:bg-surface-container-low transition-colors group flex items-start gap-4" style="transform: translateY(0px); transition: 0.5s ease-out;" data-stitch-orig-opacity="1"><div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person_search</span></div><div class="flex-1"><div class="flex justify-between mb-1"><span class="font-bold text-on-surface">ChatGPT-User</span><span class="text-on-surface-variant text-sm">Just now</span></div><div class="flex gap-6 text-on-surface-variant text-sm"><span class="flex items-center gap-1">Live-fetch bot. Triggered when a user asks to summarize a specific URL.</span></div></div><span class="px-2 py-0.5 bg-surface-container text-on-surface rounded text-xs font-bold">Live-Fetch</span></div></div>
+<div class="bg-surface-container-low/50 p-4 text-center">
+<button class="text-primary font-bold font-label-md text-label-md hover:underline">View Full Agent Analytics →</button>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Agent Stats Section -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-surface-container-low/30 border-y border-outline-variant/10">
+  <div class="max-w-container-max mx-auto">
+    <div class="mb-16">
+      <h2 class="font-headline-lg text-headline-lg mb-4 text-on-surface">Agent Statistics &amp; Training</h2>
+      <p class="text-on-surface-variant font-body-lg text-body-lg max-w-xl">Deep dive into the frequency and depth of AI training cycles on your infrastructure.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+      <!-- Training Frequency -->
+      <div class="bento-card p-8 rounded-2xl">
+        <div class="flex items-center gap-3 mb-8">
+          <span class="material-symbols-outlined text-primary">bar_chart</span>
+          <h3 class="font-headline-md text-headline-md">Training Frequency (30d)</h3>
+        </div>
+        <div class="space-y-6">
+          <div class="space-y-2">
+            <div class="flex justify-between font-label-md text-label-md">
+              <span class="font-medium">ChatGPT (OpenAI)</span>
+              <span class="text-primary font-bold">42 sessions</span>
+            </div>
+            <div class="h-2 bg-surface-container rounded-full overflow-hidden">
+              <div class="h-full bg-primary w-[85%]"></div>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <div class="flex justify-between font-label-md text-label-md">
+              <span class="font-medium">Claude (Anthropic)</span>
+              <span class="text-on-surface font-bold">28 sessions</span>
+            </div>
+            <div class="h-2 bg-surface-container rounded-full overflow-hidden">
+              <div class="h-full bg-secondary w-[60%]"></div>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <div class="flex justify-between font-label-md text-label-md">
+              <span class="font-medium">Perplexity</span>
+              <span class="text-on-surface font-bold">15 sessions</span>
+            </div>
+            <div class="h-2 bg-surface-container rounded-full overflow-hidden">
+              <div class="h-full bg-surface-dim w-[35%]"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Last Scanned Timeline -->
+      <div class="bento-card p-8 rounded-2xl">
+        <div class="flex items-center gap-3 mb-8">
+          <span class="material-symbols-outlined text-primary">timeline</span>
+          <h3 class="font-headline-md text-headline-md">Last Scanned Timeline</h3>
+        </div>
+        <div class="space-y-6 relative before:absolute before:left-[11px] before:top-2 before:bottom-2 before:w-0.5 before:bg-outline-variant/30">
+          <div class="relative pl-8">
+            <div class="absolute left-0 top-1.5 w-6 h-6 rounded-full bg-surface-container border-2 border-primary flex items-center justify-center">
+              <div class="w-2 h-2 rounded-full bg-primary"></div>
+            </div>
+            <div class="font-label-md text-label-md text-on-surface font-bold">Technical Documentation</div>
+            <div class="text-sm text-on-surface-variant">Today, 14:22 • JSON, Markdown</div>
+          </div>
+          <div class="relative pl-8">
+            <div class="absolute left-0 top-1.5 w-6 h-6 rounded-full bg-surface-container border-2 border-secondary flex items-center justify-center">
+              <div class="w-2 h-2 rounded-full bg-secondary"></div>
+            </div>
+            <div class="font-label-md text-label-md text-on-surface font-bold">Blog Archives</div>
+            <div class="text-sm text-on-surface-variant">Yesterday, 09:45 • HTML, Images</div>
+          </div>
+          <div class="relative pl-8">
+            <div class="absolute left-0 top-1.5 w-6 h-6 rounded-full bg-surface-container border-2 border-surface-dim flex items-center justify-center">
+              <div class="w-2 h-2 rounded-full bg-surface-dim"></div>
+            </div>
+            <div class="font-label-md text-label-md text-on-surface font-bold">Pricing Tables</div>
+            <div class="text-sm text-on-surface-variant">Oct 24, 23:10 • Structured Data</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing Section -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop border-b border-outline-variant/10">
+  <div class="max-w-container-max mx-auto text-center">
+    <div class="max-w-2xl mx-auto">
+      <h2 class="font-display-lg text-display-lg mb-6 text-on-surface tracking-tight">Custom Solutions for Your Analytics Needs</h2>
+      <p class="text-on-surface-variant font-body-lg text-body-lg mb-10">
+        Every infrastructure is unique. We provide tailored monitoring and enforcement strategies for high-traffic platforms and enterprise data lakes.
+      </p>
+      <div class="flex flex-col sm:flex-row justify-center gap-4">
+        <button class="bg-primary text-on-primary px-10 py-4 rounded-lg font-bold text-lg hover:opacity-90 transition-opacity">
+          Contact Sales
+        </button>
+        <button class="border border-outline text-on-surface px-10 py-4 rounded-lg font-bold text-lg hover:bg-surface-container transition-colors">
+          Get a Quote
+        </button>
+      </div>
+      <div class="mt-12 flex items-center justify-center gap-8 text-on-surface-variant">
+        <div class="flex items-center gap-2 font-label-md text-label-md">
+          <span class="material-symbols-outlined text-primary">verified_user</span>
+          Enterprise Ready
+        </div>
+        <div class="flex items-center gap-2 font-label-md text-label-md">
+          <span class="material-symbols-outlined text-primary">support_agent</span>
+          24/7 Support
+        </div>
+        <div class="flex items-center gap-2 font-label-md text-label-md"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop">
+
+</section>
+
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-outline-variant/30">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-12 max-w-container-max mx-auto">
+<div class="lg:col-span-1">
+<div class="text-headline-md font-headline-md font-bold text-primary mb-4">AgentGate</div>
+<p class="text-on-surface-variant font-body-sm text-body-sm mb-6">Providing transparency and analytics for the age of autonomous agents.</p>
+</div>
+<div>
+<h4 class="text-on-surface font-bold font-label-md text-label-md mb-6">Product</h4>
+<ul class="space-y-4">
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors font-body-sm text-body-sm" href="#">Features</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors font-body-sm text-body-sm" href="#">API Reference</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors font-body-sm text-body-sm" href="#">Pricing</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors font-body-sm text-body-sm" href="#">Status</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-on-surface font-bold font-label-md text-label-md mb-6">Company</h4>
+<ul class="space-y-4">
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors font-body-sm text-body-sm" href="#">About Us</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors font-body-sm text-body-sm" href="#">Privacy Policy</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors font-body-sm text-body-sm" href="#">Terms of Service</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors font-body-sm text-body-sm" href="#">Security</a></li>
+</ul>
+</div>
+<div class="">
+<h4 class="text-on-surface font-bold font-label-md text-label-md mb-6">Subscribe</h4>
+<p class="text-on-surface-variant font-body-sm text-body-sm mb-4">Providing transparency and analytics for the age of autonomous agents.</p>
+<div class="flex gap-2">
+<input class="bg-white border border-outline-variant rounded-lg px-4 py-2 text-sm focus:ring-2 focus:ring-primary outline-none flex-1" placeholder="Email address" type="email">
+<button class="bg-primary text-on-primary p-2 rounded-lg hover:opacity-90"><span class="material-symbols-outlined">send</span></button>
+</div>
+</div>
+</div>
+<div class="px-margin-mobile md:px-margin-desktop py-6 border-t border-outline-variant/10 max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+<span class="text-on-surface-variant font-body-sm text-body-sm">© 2024 AgentGate AI. All rights reserved.</span>
+<div class="flex gap-6">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">brand_family</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">alternate_email</span></a>
+</div>
+</div>
+</footer>
+<script class="">
+        // Micro-interaction for live list
+        document.addEventListener('DOMContentLoaded', () => {
+            const listItems = document.querySelectorAll('.divide-y > div');
+            listItems.forEach((item, index) => {
+                item.style.opacity = '0';
+                item.style.transform = 'translateY(10px)';
+                setTimeout(() => {
+                    item.style.transition = 'all 0.5s ease-out';
+                    item.style.opacity = '1';
+                    item.style.transform = 'translateY(0)';
+                }, index * 150);
+            });</script></body></html>
